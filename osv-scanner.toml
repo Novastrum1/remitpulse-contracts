@@ -1,0 +1,35 @@
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0620"
+ignoreUntil = 2027-03-21
+reason = "curve25519-dalek AVX-512 math bug. Not found in the deployed WASM. Accepted by the repository owner on 2026-12-21."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0387"
+ignoreUntil = 2027-03-21
+reason = "crypto-bigint timing variability. Not found in the deployed WASM. Accepted by the repository owner on 2026-12-21."
+
+[[IgnoredVulns]]
+id = "GHSA-pm4j-7r4q-ccg8"
+ignoreUntil = 2027-03-21
+reason = "soroban-env-host address conversion bug. Not found in the deployed WASM. Accepted by the repository owner on 2026-12-21."
+
+[[IgnoredVulns]]
+id = "GHSA-x57h-xx53-v53w"
+ignoreUntil = 2027-03-21
+reason = "stellar-xdr length check bypass. Not found in the deployed WASM. Accepted by the repository owner on 2026-12-21."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0543"
+ignoreUntil = 2027-03-21
+reason = "chrono unmaintained. Not found in the deployed WASM. Accepted by the repository owner on 2026-12-21."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0388"
+ignoreUntil = 2027-03-21
+reason = "derivative unmaintained. Not found in the deployed WASM. Accepted by the repository owner on 2026-12-21."
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2024-0436"
+ignoreUntil = 2027-03-21
+reason = "paste unmaintained. Not found in the deployed WASM. Accepted by the repository owner on 2026-12-21."
+
